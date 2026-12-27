@@ -1,0 +1,58 @@
+{
+  "actualizado": "2026-12-27T02:50:56.491Z",
+  "autora": "Scarlett Ruiz",
+  "proyectos": [
+    {
+      "slug": "01-agrocycle-nasa",
+      "orden": 1,
+      "titulo": "AgroCycle Chile & Monitor Geomagnético NASA",
+      "categoria": "Ciencia y Datos Abiertos",
+      "estado": "Demo activa en vivo",
+      "demo": "https://workers.dev",
+      "repo": "https://github.com",
+      "resumen": "Ecosistema ligero de observación climática, agrícola y geomagnética en tiempo real conectado a telemetría abierta oficial de la NASA (DONKI), diseñado bajo principios de bajo cómputo.",
+      "impacto": "Democratiza el acceso a datos científicos y alertas espaciales/climáticas sin requerir servidores costosos ni consumir recursos en dispositivos modestos.",
+      "limites": "Depende de la disponibilidad y cuota horaria de la clave pública DEMO_KEY de NASA; no reemplaza sistemas oficiales de alerta temprana civil.",
+      "casosBorde": "Manejo de respuestas vacías cuando el campo geomagnético está estable (sin tormentas Kp mayores) y caché de 1 hora en el borde para evitar saturar la API."
+    },
+    {
+      "slug": "02-nimbus-utem",
+      "orden": 2,
+      "titulo": "Proyecto Nimbus (UTEM)",
+      "categoria": "Universidad y Productividad",
+      "estado": "Prototipo documentado",
+      "demo": "N/A",
+      "repo": "https://github.com",
+      "resumen": "Plataforma web enfocada en la organización académica, planificación de estudio y apoyo cognitivo con interfaz limpia para estudiantes universitarios.",
+      "impacto": "Reduce la sobrecarga visual y facilita estructurar entregas, evaluaciones y materiales de estudio de forma ordenada.",
+      "limites": "Versión inicial centrada en arquitectura de interfaz y flujos base; opera sin base de datos comercial multiusuario en la nube.",
+      "casosBorde": "Validación de estructura modular para funcionar en pantallas pequeñas y entornos con conexión intermitente."
+    },
+    {
+      "slug": "03-premio-sustenta",
+      "orden": 3,
+      "titulo": "Auditoría de Sostenibilidad Empresarial (Premio Sustenta)",
+      "categoria": "Auditoría y Sostenibilidad",
+      "estado": "Certificación completada (2026)",
+      "demo": "N/A",
+      "repo": "https://github.com",
+      "resumen": "Diagnóstico técnico y evaluación de criterios de sostenibilidad operacional desarrollados en el programa Premio Sustenta (UTEM) junto a Asesorías Asgreen.",
+      "impacto": "Permite detectar brechas ambientales y de eficiencia operativa mediante listas de verificación auditables y accionables.",
+      "limites": "Por acuerdos de confidencialidad, los datos internos de organizaciones evaluadas no son públicos; se documenta únicamente la metodología y criterios técnicos.",
+      "casosBorde": "Estandarización de matrices de evaluación para evitar ambigüedades en criterios sin evidencia documental completa."
+    },
+    {
+      "slug": "agrocycle-chile",
+      "orden": 99,
+      "titulo": "AgroCycle Chile",
+      "categoria": "Hackathon / Open Source",
+      "estado": "Demo activa",
+      "demo": "https://streamlit.app",
+      "repo": "https://github.com",
+      "resumen": "Aplicación ligera para análisis agrícola y climático utilizando datos abiertos de la NASA y procesamiento en Python/Pandas.",
+      "impacto": "No especificado",
+      "limites": "Depende de la disponibilidad de las APIs públicas de NASA y opera bajo cuota gratuita comunitaria de Streamlit (puede entrar en reposo tras inactividad).",
+      "casosBorde": "No especificado"
+    }
+  ]
+}

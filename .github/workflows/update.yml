@@ -1,0 +1,29 @@
+name: Actualizar Vitrina Diaria
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Compilar vitrina accesible
+        run: deno run --allow-read --allow-write --allow-net scripts/build.ts
+      - name: Publicar cambios si hubo actualizaciones
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@github.com"
+          git add dist/
+          git diff --staged --quiet || git commit -m "chore: actualiza vitrina diaria"
+          git push
